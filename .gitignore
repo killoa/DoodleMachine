@@ -1,0 +1,10 @@
+# Python environment
+.venv/
+
+# Quick, Draw! drawings (39 MB, downloaded again by the notebook)
+data/
+
+# Temporary files
+__pycache__/
+.ipynb_checkpoints/
+.vscode/
